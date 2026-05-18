@@ -1,0 +1,24 @@
+{
+    "nome": "luisao",
+    "vida": 146,
+    "vida_max": 180,
+    "ataque": 35,
+    "arma": {
+        "nome": "Espada de Ferro",
+        "ataque": 5,
+        "raridade": "Comum"
+    },
+    "xp": 189,
+    "nivel": 5,
+    "ouro": 920,
+    "inventario": [
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura",
+        "Poção de Cura"
+    ]
+}
